@@ -6,6 +6,25 @@ Static site implemented from the Claude Design deck
 
 No build step, no dependencies. Plain HTML, one stylesheet, one script.
 
+**Live:** <https://aous-mohamad97.github.io/many-shades-of-jade/>
+
+## Deploying
+
+GitHub Pages serves `main` at the repository root — pushing to `main` publishes.
+There is no CI step and nothing to build.
+
+```bash
+git push
+```
+
+`.nojekyll` is present so Pages serves every file verbatim instead of running
+Jekyll over it.
+
+Every page currently carries `<meta name="robots" content="noindex">` because
+the placeholder figures below are live. **Remove that tag from all seven pages
+when the real content lands** — until then the site is reachable by link but
+won't be indexed.
+
 ## Run it
 
 ```bash
